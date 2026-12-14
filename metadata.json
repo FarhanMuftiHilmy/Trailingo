@@ -1,0 +1,6 @@
+{
+  "name": "Recall Arena",
+  "description": "Monorepo Spaced Repetition (FSRS) app combined with RPG Boss Raids and 1v1 Recall Duels",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
